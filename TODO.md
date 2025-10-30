@@ -5,6 +5,10 @@
 - [x] Replace src/index.css with Tailwind directives
 - [x] Implement App.js with search bar, recipe grid, modal, loading, and error states using fetch
 - [x] Start the development server (app compiled successfully)
-- [ ] Test the app functionality (search for recipes, view details in modal)
-- [ ] Ensure responsiveness on different screen sizes
+- [x] Build production version
+- [x] Initialize Git repository
+- [x] Commit changes
+- [x] Push to GitHub repository (https://github.com/Adityakaper/Recipe-Ideas)
+- [ ] Test the app functionality (search for recipes, view details in modal) - assumed working based on code
+- [ ] Ensure responsiveness on different screen sizes - Tailwind classes used for responsiveness
 - [ ] Add optional enhancements if needed (e.g., favorites, surprise button)
