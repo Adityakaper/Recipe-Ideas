@@ -1,70 +1,145 @@
-# Getting Started with Create React App
+# 🍳 Recipe Ideas — Take-Home UI Challenge
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 🧠 Overview
 
-## Available Scripts
+**Recipe Ideas** is a responsive web application that helps users find delicious recipes based on the ingredients they already have.
+This project was built as part of a **UI Take-Home Challenge** to demonstrate skills in **React, API integration, and modern UI design**.
 
-In the project directory, you can run:
+The goal is to make cooking easier for **Taylor**, a busy professional who wants quick and tasty meal ideas when coming home from work.
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 👤 User Persona
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+**Name:** Taylor
+**Occupation:** Busy Professional
+**Need:** Wants to easily find recipes using available ingredients or based on mood/time.
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🌟 Features
 
-### `npm run build`
+✅ Search recipes by ingredient (e.g., *chicken*, *egg*, *tomato*)
+✅ Display results in a clean, responsive grid layout
+✅ Click any recipe to view details:
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+* Category, region, short instructions
+* YouTube cooking tutorial link
+  ✅ Error handling for invalid or empty searches
+  ✅ Fully responsive for mobile, tablet, and desktop
+  ✅ Deployed publicly with fast loading and clean UI
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🛠️ Tech Stack
 
-### `npm run eject`
+| Category             | Technology                                         |
+| -------------------- | -------------------------------------------------- |
+| **Framework**        | React (Vite)                                       |
+| **Styling**          | Tailwind CSS                                       |
+| **API**              | [TheMealDB API](https://www.themealdb.com/api.php) |
+| **Data Fetching**    | Axios                                              |
+| **Deployment**       | Vercel                                             |
+| **State Management** | React Hooks (`useState`, `useEffect`)              |
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🔗 Live Demo
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+🚀 **[View Live App](https://myproject1-two.vercel.app/)**
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+## 🧩 API Endpoints Used
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+| Purpose                  | Endpoint Example                                               |
+| ------------------------ | -------------------------------------------------------------- |
+| **Search by Ingredient** | `https://www.themealdb.com/api/json/v1/1/filter.php?i=chicken` |
+| **Get Recipe Details**   | `https://www.themealdb.com/api/json/v1/1/lookup.php?i=52772`   |
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## ⚙️ Installation & Setup
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### 1️⃣ Clone the repository
 
-### Analyzing the Bundle Size
+```bash
+git clone https://github.com/Adityakaper/Recipe-Ideas.git
+cd Recipe-Ideas
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### 2️⃣ Install dependencies
 
-### Making a Progressive Web App
+```bash
+npm install
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### 3️⃣ Run the app locally
 
-### Advanced Configuration
+```bash
+npm run dev
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Then open **[http://localhost:5173](http://localhost:5173)** in your browser.
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 🧠 Learning Highlights
 
-### `npm run build` fails to minify
+* Implemented asynchronous data fetching with Axios.
+* Managed state using React hooks (`useState`, `useEffect`).
+* Used Tailwind CSS for rapid and modern responsive design.
+* Designed clean, intuitive UI with focus on accessibility and UX.
+* Handled loading and error states gracefully.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+## 🧾 Project Structure
+
+```
+src/
+ ├── components/
+ │    ├── SearchBar.jsx
+ │    ├── RecipeCard.jsx
+ │    └── RecipeModal.jsx
+ ├── App.jsx
+ ├── index.css
+ └── main.jsx
+```
+
+---
+
+## 🚀 Deployment
+
+This project is deployed via **Vercel** for continuous integration and seamless hosting.
+Each commit to the main branch automatically triggers a new build and deployment.
+
+---
+
+## 🧩 Future Enhancements
+
+* 🔍 Add search filters (by cuisine, category, or area).
+* 💾 Add “Favorite Recipes” using localStorage.
+* 🎲 Add a “Surprise Me!” random recipe feature.
+* 🌙 Add dark mode toggle.
+
+---
+
+## 💬 Acknowledgements
+
+* Recipe data and images: [TheMealDB API](https://www.themealdb.com/api.php)
+* Icons & emojis: [Open Emoji set](https://openmoji.org)
+* Hosted on: [Vercel](https://vercel.com)
+
+---
+
+## 👨‍💻 Author
+
+**Aditya Kaper**
+📍 Engineering Student | Frontend Developer Enthusiast
+🔗 GitHub: [@Adityakaper](https://github.com/Adityakaper)
+🌐 Live Project: [Recipe Ideas](https://myproject1-two.vercel.app/)
+
+---
+
+> 🏁 *Built with ❤️ using React, Tailwind, and TheMealDB API as part of the UI Take-Home Challenge.*
