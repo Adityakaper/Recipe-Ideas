@@ -19,12 +19,12 @@ The goal is to make cooking easier for **Taylor**, a busy professional who wants
 
 ## 🌟 Features
 
-✅ Search recipes by ingredient (e.g., *chicken*, *egg*, *tomato*)
+✅ Search recipes by ingredient (e.g., _chicken_, _egg_, _tomato_)
 ✅ Display results in a clean, responsive grid layout
 ✅ Click any recipe to view details:
 
-* Category, region, short instructions
-* YouTube cooking tutorial link
+- Category, region, short instructions
+- YouTube cooking tutorial link
   ✅ Error handling for invalid or empty searches
   ✅ Fully responsive for mobile, tablet, and desktop
   ✅ Deployed publicly with fast loading and clean UI
@@ -35,12 +35,12 @@ The goal is to make cooking easier for **Taylor**, a busy professional who wants
 
 | Category             | Technology                                         |
 | -------------------- | -------------------------------------------------- |
-| **Framework**        | React (Vite)                                       |
+| **Framework**        | React (Create React App)                           |
 | **Styling**          | Tailwind CSS                                       |
 | **API**              | [TheMealDB API](https://www.themealdb.com/api.php) |
-| **Data Fetching**    | Axios                                              |
-| **Deployment**       | Vercel                                             |
-| **State Management** | React Hooks (`useState`, `useEffect`)              |
+| **Data Fetching**    | Fetch API                                          |
+| **Deployment**       | GitHub Pages                                       |
+| **State Management** | React Hooks (`useState`)                           |
 
 ---
 
@@ -77,20 +77,20 @@ npm install
 ### 3️⃣ Run the app locally
 
 ```bash
-npm run dev
+npm start
 ```
 
-Then open **[http://localhost:5173](http://localhost:5173)** in your browser.
+Then open **[http://localhost:3000](http://localhost:3000)** in your browser.
 
 ---
 
 ## 🧠 Learning Highlights
 
-* Implemented asynchronous data fetching with Axios.
-* Managed state using React hooks (`useState`, `useEffect`).
-* Used Tailwind CSS for rapid and modern responsive design.
-* Designed clean, intuitive UI with focus on accessibility and UX.
-* Handled loading and error states gracefully.
+- Implemented asynchronous data fetching with Fetch API.
+- Managed state using React hooks (`useState`).
+- Used Tailwind CSS for rapid and modern responsive design.
+- Designed clean, intuitive UI with focus on accessibility and UX.
+- Handled loading and error states gracefully.
 
 ---
 
@@ -118,18 +118,18 @@ Each commit to the main branch automatically triggers a new build and deployment
 
 ## 🧩 Future Enhancements
 
-* 🔍 Add search filters (by cuisine, category, or area).
-* 💾 Add “Favorite Recipes” using localStorage.
-* 🎲 Add a “Surprise Me!” random recipe feature.
-* 🌙 Add dark mode toggle.
+- 🔍 Add search filters (by cuisine, category, or area).
+- 💾 Add “Favorite Recipes” using localStorage.
+- 🎲 Add a “Surprise Me!” random recipe feature.
+- 🌙 Add dark mode toggle.
 
 ---
 
 ## 💬 Acknowledgements
 
-* Recipe data and images: [TheMealDB API](https://www.themealdb.com/api.php)
-* Icons & emojis: [Open Emoji set](https://openmoji.org)
-* Hosted on: [Vercel](https://vercel.com)
+- Recipe data and images: [TheMealDB API](https://www.themealdb.com/api.php)
+- Icons & emojis: [Open Emoji set](https://openmoji.org)
+- Hosted on: [Vercel](https://vercel.com)
 
 ---
 
@@ -142,4 +142,4 @@ Each commit to the main branch automatically triggers a new build and deployment
 
 ---
 
-> 🏁 *Built with ❤️ using React, Tailwind, and TheMealDB API as part of the UI Take-Home Challenge.*
+> 🏁 _Built with ❤️ using React, Tailwind, and TheMealDB API as part of the UI Take-Home Challenge._
