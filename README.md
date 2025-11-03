@@ -142,4 +142,5 @@ Each commit to the main branch automatically triggers a new build and deployment
 
 ---
 
-> 🏁 _Built with ❤️ using React, Tailwind, and TheMealDB API as part of the UI Take-Home Challenge._
+> 🏁 _Built with ❤️ using React, Tailwind, and TheMealDB API as part of the UI Take-Home Challenge._done
+> 
